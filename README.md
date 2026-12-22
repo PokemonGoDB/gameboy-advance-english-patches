@@ -11,6 +11,7 @@ English translation patches for Japanese Game Boy Advance games.
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
 | --- | --- | --- | --- | --- | --- |
+| [One Piece: Nanatsu-jima no Daihihou](games/one-piece-nanatsu-jima/README.md) (Banpresto's 2002 One Piece RPG) | Game Boy Advance | [1.0](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0) | BPS | `FD4CE9C8` | `4559F5ED` |
 | [Tomato Adventure](games/tomato-adventure/README.md) (AlphaDream's 2002 RPG with Gimmick battles; a revision of the v1.1.1 fan translation) | Game Boy Advance | [1.0](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/tomato-adventure-v1.0) | BPS | `E37CA939` | `3A0110CC` |
 
 Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
