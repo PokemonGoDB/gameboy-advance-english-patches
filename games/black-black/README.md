@@ -1,4 +1,4 @@
-# Black Black: Bura Bura (Game Boy Advance) - English translation patch v1.0
+# Black Black: Bura Bura (Game Boy Advance) - English translation patch v1.0.1
 
 **Black Black: Bura Bura** (ブラックブラック ブラブラ) is Capcom's 2002 dungeon RPG about raising monsters, released only in Japan. A young Monster Piper explores the dungeons beneath Treasure Town, befriends and breeds monsters with a flute, and tries to become Monster Master.
 
@@ -37,10 +37,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: game code `AWEJ`, revision 0, 8 MiB, CRC32 `05A4303E`, SHA-1 `80cbb4fbfaf5b0b0f2a01b82c46b672b69ef3fae`.
-2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `9976B714`.
+2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `27A1E9AC`.
 3. Keep the `.gba` extension.
 
-**Download:** `black-black-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/black-black-v1.0).
+**Download:** `black-black-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/black-black-v1.0.1).
 
 **Secrets**
 
@@ -55,6 +55,7 @@
 
 **Changelog**
 
+* **v1.0.1**: one battle speech bubble corrected from "NO WAY!!" to "SHUT UP!!" to match the Japanese. Leftover Japanese removed from the menu's day count and from behind the selected HIRA and KATA tabs in name entry.
 * **v1.0**: first release.
 
 **Credits**

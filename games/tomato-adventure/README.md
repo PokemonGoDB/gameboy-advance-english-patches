@@ -1,4 +1,4 @@
-# Tomato Adventure (Game Boy Advance) - English translation patch v1.0
+# Tomato Adventure (Game Boy Advance) - English translation patch v1.0.1
 
 **Tomato Adventure** (トマトアドベンチャー) is AlphaDream's 2002 RPG, published by Nintendo only in Japan. In the Ketchup Kingdom, King Abira's Super Kara-Cooker is meant to let kids stay kids forever, and DeMille sets out through his country's towns, fighting with Gimmicks: toy-like weapons that each have their own timing game.
 
@@ -40,10 +40,10 @@
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: Tomato Adventure (Japan), game code `AGLJ`, revision 0, 8 MiB, CRC32 `E37CA939`, SHA-1 `80f7968343e49e4d8a22afc2771ef26564506f17`.
-2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `3A0110CC`.
+2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `0DA9EAEB`.
 3. Keep the `.gba` extension.
 
-**Download:** `tomato-adventure-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/tomato-adventure-v1.0).
+**Download:** `tomato-adventure-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/tomato-adventure-v1.0.1).
 
 **Secrets**
 
@@ -59,6 +59,7 @@
 
 **Changelog**
 
+* **v1.0.1**: the villa greeting reads "Welcome to (name)'s villa!", "Droppers" is capitalised throughout one scene that had it in lower case, and four messages that scrolled away too early now fit their box.
 * **v1.0**: first release of the revision.
 
 **Credits**

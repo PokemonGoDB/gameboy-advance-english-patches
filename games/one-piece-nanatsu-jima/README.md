@@ -1,4 +1,4 @@
-# One Piece: Nanatsu-jima no Daihihou (Game Boy Advance) - English translation patch v1.0
+# One Piece: Nanatsu-jima no Daihihou (Game Boy Advance) - English translation patch v1.0.1
 
 **From TV Animation One Piece: Nanatsu-jima no Daihihou** (ワンピース ナナツ島の大秘宝, "The Great Hidden Treasure of Nanatsu Island") is a One Piece RPG released by Banpresto only in Japan in 2002. Luffy's crew reaches the Grand Line and goes hunting for treasure across the islands of Nanatsu.
 
@@ -40,10 +40,10 @@ The manor parrot event asks for a password. Type one of these on the ABC page, i
 **How to patch**
 
 1. Get your own copy of the original Japanese ROM: game code `AO7J`, revision 0, 8 MiB, CRC32 `FD4CE9C8`, SHA-1 `7f1448b7f9d71e9701162749766cd3374b2965d8`.
-2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `4559F5ED`. It is 64 KiB larger than the original.
+2. Apply the patch to the clean Japanese ROM (not to an already patched one) with Floating IPS, beat or ROM Patcher JS. The patched ROM's CRC32 is `C7A96215`. It is 64 KiB larger than the original.
 3. Keep the `.gba` extension.
 
-**Download:** `one-piece-nanatsu-jima-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0).
+**Download:** `one-piece-nanatsu-jima-en-1.0.1.bps` on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0.1).
 
 **Secrets**
 
@@ -51,7 +51,7 @@ The manor parrot event asks for a password. Type one of these on the ABC page, i
 
 **Known issues**
 
-* **The game has not been played through from start to finish.** All 423 story events, the final fight, the ending and the credits were run from the developer event list, with fights won by editing memory. Moving from one scene to the next in normal play has no play test. Keep more than one save, and please report anything that stops you.
+* **The game has not been played through from start to finish.** All 423 story events were started from the developer event list, but many were not watched to the end: about 60% of their messages were seen in the scene itself. The final fight, the ending and the credits were run the same way, with fights won by editing memory. Every line of dialogue was also checked in the game's text box. Moving from one scene to the next in normal play has no play test. Keep more than one save, and please report anything that stops you.
 * A serial card code, link play and real hardware have not been tested.
 * Some graphics data (the first 2 MB of the game file and the field map tiles) was not drawn out and searched for leftover Japanese.
 * Item sorting is unchanged from the Japanese game, so English item names are not sorted A to Z.
@@ -59,6 +59,7 @@ The manor parrot event asks for a password. Type one of these on the ABC page, i
 
 **Changelog**
 
+* **v1.0.1**: a line of Sanji's reads correctly in its scene, the Eye of Xiquiripat has its proper name when obtained, and the capitals in Old Tunnel and the key and purse messages are consistent. The testing note above was corrected: v1.0's page overstated how much of the story events had been seen.
 * **v1.0**: first release.
 
 **Credits**
