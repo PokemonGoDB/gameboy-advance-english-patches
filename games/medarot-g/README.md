@@ -39,7 +39,7 @@
 2. Apply the patch to the clean Japanese ROM with Floating IPS, beat or ROM Patcher JS.
 3. Keep the `.gba` extension.
 
-**Download:** the patches are on the [release page](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/medarot-g-v1.0).
+**Download:** [Kabuto patch](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/medarot-g-kabuto-v1.0) · [Kuwagata patch](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/medarot-g-kuwagata-v1.0).
 
 **Known issues and limits**
 
