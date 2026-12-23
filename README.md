@@ -11,7 +11,7 @@ English translation patches for Japanese Game Boy Advance games.
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
 | --- | --- | --- | --- | --- | --- |
-| [Black Black: Bura Bura](games/black-black/README.md) (Capcom's 2002 monster-raising dungeon RPG) | Game Boy Advance | [1.0.1](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/black-black-v1.0.1) | BPS | `05A4303E` | `27A1E9AC` |
+| [Black Black: Bura Bura](games/black-black/README.md) (Capcom's 2002 monster-raising dungeon RPG) | Game Boy Advance | [1.0.2](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/black-black-v1.0.2) | BPS | `05A4303E` | `264D9851` |
 | [One Piece: Nanatsu-jima no Daihihou](games/one-piece-nanatsu-jima/README.md) (Banpresto's 2002 One Piece RPG) | Game Boy Advance | [1.0.1](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0.1) | BPS | `FD4CE9C8` | `C7A96215` |
 | [Tomato Adventure](games/tomato-adventure/README.md) (AlphaDream's 2002 RPG with Gimmick battles; a revision of the v1.1.1 fan translation) | Game Boy Advance | [1.0.1](https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/tomato-adventure-v1.0.1) | BPS | `E37CA939` | `0DA9EAEB` |
 
