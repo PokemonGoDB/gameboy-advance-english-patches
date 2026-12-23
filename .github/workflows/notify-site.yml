@@ -1,0 +1,31 @@
+# Tell the site (retroretold.com) to pull the GBA releases after every push and release here, so a new version is
+# there within minutes. The site reads versions from gameboy-advance-claims, titles.json, so this waits a minute for
+# the release to be recorded there first. Needs the SITE_DISPATCH_TOKEN secret: a fine-grained token for
+# PokemonGoDB/swanrevival-site with Contents: read and write. Keep it out of the claims repository, where other
+# people can push. Without the secret this does nothing, and the site's scheduled sync picks the change up instead.
+name: Notify site
+
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: notify-site
+  cancel-in-progress: true
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          if [ -z "$GH_TOKEN" ]; then echo "::notice::SITE_DISPATCH_TOKEN isn't set. The site's scheduled sync will pick this up."; exit 0; fi
+          sleep 60
+          gh api repos/PokemonGoDB/swanrevival-site/dispatches -f event_type=patches-updated
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
