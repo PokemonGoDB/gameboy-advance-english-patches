@@ -7,6 +7,10 @@ English translation patches for Japanese Game Boy Advance games.
 > text) before release. Nobody on the project is a professional translator. Please **don't upload these patches to
 > romhacking sites** (romhacking.net and the like).
 
+[Browse the full catalog on Retro Retold](https://retroretold.com/gameboy-advance/) to check compatible versions and apply patches in your browser.
+
+Featured game guides · [Medarot G Kabuto](https://retroretold.com/gameboy-advance/medarot-g-kabuto/) · [Medarot G Kuwagata](https://retroretold.com/gameboy-advance/medarot-g-kuwagata/)
+
 ## Patches
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
@@ -39,5 +43,5 @@ happened. A save state or screenshot helps.
 
 The [Game Boy](https://github.com/PokemonGoDB/gameboy-english-patches) and
 [WonderSwan](https://github.com/PokemonGoDB/wonderswan-english-patches) English patches, and
-[swanrevival.com/gameboy-advance](https://swanrevival.com/gameboy-advance/), which lists who is translating which
+[retroretold.com/gameboy-advance](https://retroretold.com/gameboy-advance/), which lists who is translating which
 Game Boy Advance game.
